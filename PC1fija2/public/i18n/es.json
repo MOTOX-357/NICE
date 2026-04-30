@@ -1,0 +1,11 @@
+﻿{
+  "TOOLBAR": {
+    "TITLE": "Exposiciones del Instituto de Arte de Chicago"
+  },
+  "EXHIBITIONS": {
+    "LIST_TITLE": "Información de Todas las Exposiciones",
+    "STATUS": "Estado",
+    "GALLERY": "Galería",
+    "VIEW_DETAILS": "Ver Detalles"
+  }
+}

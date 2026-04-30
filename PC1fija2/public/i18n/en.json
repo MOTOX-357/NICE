@@ -1,0 +1,11 @@
+﻿{
+  "TOOLBAR": {
+    "TITLE": "Art Institute of Chicago Exhibitions"
+  },
+  "EXHIBITIONS": {
+    "LIST_TITLE": "All Exhibitions Information",
+    "STATUS": "Status",
+    "GALLERY": "Gallery",
+    "VIEW_DETAILS": "View Details"
+  }
+}
